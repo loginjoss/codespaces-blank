@@ -1,1 +1,2 @@
-print("No new line", end="--")
+name = input("Enter your name: ")
+print("Hi,", name)
