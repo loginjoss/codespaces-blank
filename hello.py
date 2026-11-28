@@ -1,2 +1,4 @@
-print("Hello World!")
-print("I am start  ing to learn programming.")
+name = 22
+name = name + 1
+
+print (name)
